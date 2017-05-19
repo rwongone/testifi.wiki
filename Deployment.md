@@ -1,0 +1,5 @@
+`make deploy` to create the Docker-in-Docker container called `testifi_deploy` which will create the Rails 5.0 web server container and PostgreSQL database container. Since we mount the `/var/run/docker.sock` Docker socket between the host and D-in-D container, the containers created become its siblings, and are connected via the host's Docker Engine.
+
+`testifi_deploy` uses Docker Compose to create a Docker network, `testifi_default`. The Rails container `testifi_app` and Postgres container `testifi_db` are added to this network. With this, the database configuration of our Rails application is able to reach the Postgres container using the hostname "db" (the service name of the `testifi_db` container, or "testifi_db", the name of the database container.
+
+Will refer to http://stackoverflow.com/questions/18496940/how-to-deal-with-persistent-storage-e-g-databases-in-docker to set up the database properly.
