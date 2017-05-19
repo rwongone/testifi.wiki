@@ -33,7 +33,7 @@
     - Each Run has some (submitted_at, execution_state, completed_at).
     - Each Run has many TestResults.
 * When a Test has completed execution as part of a Run, its TestResult belongs to the Run.
-    - Each TestResult has some (test_id, passed?, run_time, error_msg).
+    - Each TestResult has some (test_id, passed?, run_time, error_msg, grade).
     - When a Student views a TestResult which corresponds to one of their Runs, they can only see the results for those Tests they have the privilege to access.
 * All models that include the Configurable interface have a Configuration.
     - Each Configuration has many ConfigurableProperty.
