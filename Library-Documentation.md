@@ -1,0 +1,1 @@
+docker-api ruby gem: http://www.rubydoc.info/gems/docker-api/1.33.4
